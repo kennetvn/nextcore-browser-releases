@@ -69,4 +69,4 @@ The NextCore team's NEXTCORE DESIGN store (03/11/2026): **297 drawings, 3,231 bo
 
 ## Detailed documentation
 
-[NEXTCORE DESIGN](https://docs.homestaynextcore.org/nextcore-browser/nextcore-design/) · [Migrating drawings to NEXTCORE DESIGN](https://docs.homestaynextcore.org/nextcore-browser/chuyen-ban-ve-ve-ncd/)
+[NEXTCORE DESIGN](https://docs.nextcoreops.com/nextcore-browser/nextcore-design/) · [Migrating drawings to NEXTCORE DESIGN](https://docs.nextcoreops.com/nextcore-browser/chuyen-ban-ve-ve-ncd/)

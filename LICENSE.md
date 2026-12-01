@@ -4,7 +4,7 @@
 
 NextCore Browser là phần mềm thương mại, **mã nguồn đóng**. Repo này chỉ phân phối bản cài đặt đã biên dịch, ghi chú phát hành và tài liệu giới thiệu. Không có mã nguồn trong repo này.
 
-Văn bản có hiệu lực là mục 7 «Phần mềm NextCore» của [Điều khoản sử dụng](https://homestaynextcore.org/terms). Phần dưới đây là bản tóm tắt để tiện đọc, nếu có khác biệt thì theo Điều khoản.
+Văn bản có hiệu lực là mục 7 «Phần mềm NextCore» của [Điều khoản sử dụng](https://nextcoreops.com/vi/terms/). Phần dưới đây là bản tóm tắt để tiện đọc, nếu có khác biệt thì theo Điều khoản.
 
 ## Bạn được
 
@@ -34,7 +34,7 @@ NextCore Browser dựa trên Chromium, Electron và các thành phần mã ngu�
 
 © 2026 NextCore. All rights reserved.
 
-NextCore Browser is commercial, closed-source software. This repository distributes compiled installers, release notes and product documentation only. The binding text is section 7 of the [Terms of Use](https://homestaynextcore.org/terms); this summary is for convenience and the Terms prevail.
+NextCore Browser is commercial, closed-source software. This repository distributes compiled installers, release notes and product documentation only. The binding text is section 7 of the [Terms of Use](https://nextcoreops.com/vi/terms/); this summary is for convenience and the Terms prevail.
 
 **You may:** use the app under your plan on devices signed in with your NextCore account; use the free trial; keep ownership of your own work product.
 

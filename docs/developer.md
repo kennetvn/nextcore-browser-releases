@@ -68,4 +68,4 @@ App có sẵn một **máy chủ MCP** chạy trên chính Local API. Trợ lý 
 
 ## Tài liệu chi tiết
 
-[Local API](https://docs.homestaynextcore.org/developer/local-api/) · [MCP cho AI agent](https://docs.homestaynextcore.org/developer/mcp/) · [NextCore E2E](kernel-e2e.md) · [NEXTCORE DESIGN](design.md)
+[Local API](https://docs.nextcoreops.com/developer/local-api/) · [MCP cho AI agent](https://docs.nextcoreops.com/developer/mcp/) · [NextCore E2E](kernel-e2e.md) · [NEXTCORE DESIGN](design.md)

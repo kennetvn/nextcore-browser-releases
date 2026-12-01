@@ -12,13 +12,13 @@
 ![Mô-đun](https://img.shields.io/badge/m%C3%B4--%C4%91un-24-16181D?style=flat-square)
 ![Giấy phép](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-th%C6%B0%C6%A1ng%20m%E1%BA%A1i%20%C2%B7%20m%C3%A3%20%C4%91%C3%B3ng-16181D?style=flat-square)
 
-[**Tải về**](#tải-về) · [Sáu trụ cột](#sáu-trụ-cột) · [Kiến trúc](#kiến-trúc) · [NCB Mobile](#ncb-mobile-đang-phát-triển) · [Ứng dụng thực tế](#ứng-dụng-thực-tế) · [So sánh](#so-sánh) · [Hỏi đáp](#hỏi-đáp) · [Tài liệu](https://docs.homestaynextcore.org/nextcore-browser/) · [English](README.en.md)
+[**Tải về**](#tải-về) · [Sáu trụ cột](#sáu-trụ-cột) · [Kiến trúc](#kiến-trúc) · [NCB Mobile](#ncb-mobile-đang-phát-triển) · [Ứng dụng thực tế](#ứng-dụng-thực-tế) · [So sánh](#so-sánh) · [Hỏi đáp](#hỏi-đáp) · [Tài liệu](https://docs.nextcoreops.com/nextcore-browser/) · [English](README.en.md)
 
 </div>
 
 ---
 
-> **Repo này chỉ chứa bản cài đặt, ghi chú phát hành và tài liệu giới thiệu.** NextCore Browser là phần mềm thương mại, mã nguồn đóng. Bản cài tại đây trùng từng byte với bản trên [homestaynextcore.org](https://homestaynextcore.org/nextcore-browser); đối chiếu bằng tệp `SHA512SUMS` kèm mỗi bản phát hành.
+> **Repo này chỉ chứa bản cài đặt, ghi chú phát hành và tài liệu giới thiệu.** NextCore Browser là phần mềm thương mại, mã nguồn đóng. Bản cài tại đây trùng từng byte với bản trên [nextcoreops.com](https://nextcoreops.com/vi/nextcore-browser/); đối chiếu bằng tệp `SHA512SUMS` kèm mỗi bản phát hành (cùng sha512 với `latest.yml` trên nextcoreops.com).
 
 ## NextCore Browser là gì
 
@@ -304,13 +304,13 @@ Xây trên Capacitor 8 và React, bám bản vẽ NEXTCORE DESIGN. Chi tiết: [
 - **Che thông tin đăng nhập:** agent chỉ đọc nguyên văn một ô qua lệnh riêng, từng ô một, mỗi lần gọi đều được ghi lại. Không công cụ nào trả mật khẩu proxy.
 - **Khoá Anthropic API không đi vào lệnh, tệp hay nhật ký;** chỉ vào biến môi trường của tab đó. Agent qua MCP không bật được chế độ chạy bằng khoá API.
 - **Bản cài không mang luật của Kernel;** máy bị thu hồi thì khoá bị xoá.
-- App cần kết nối tới `homestaynextcore.org` ít nhất 3 ngày một lần để giữ phiên đăng nhập.
+- App cần kết nối tới `nextcoreops.com` ít nhất 3 ngày một lần để giữ phiên đăng nhập.
 - Danh sách cập nhật (`latest*.yml`) có chữ ký số ed25519. Đối chiếu bản tải về bằng `SHA512SUMS`.
 - Báo lỗ hổng bảo mật theo [SECURITY.md](SECURITY.md).
 
 ## Tải về
 
-**Bản mới nhất: 0.3.192** (14/11/2026). Lấy bản cài và tệp `SHA512SUMS` ở [trang Releases](https://github.com/kennetvn/nextcore-browser-releases/releases/latest).
+**Bản mới nhất: 0.3.210** (29/11/2026). Bản cài tải ở [nextcoreops.com](https://nextcoreops.com/vi/nextcore-browser/); [trang Releases](https://github.com/kennetvn/nextcore-browser-releases/releases/latest) có thể chậm hơn kênh này.
 
 | Nền tảng | Tệp | Dung lượng |
 |---|---|---|
@@ -323,14 +323,14 @@ Xây trên Capacitor 8 và React, bám bản vẽ NEXTCORE DESIGN. Chi tiết: [
 Máy farm Windows có thể tải và cài bằng một dòng PowerShell, không hiện màn cảnh báo:
 
 ```powershell
-curl.exe -L -o "$env:TEMP\ncb-setup.exe" https://homestaynextcore.org/downloads/nextcore-browser/moi-nhat/windows; & "$env:TEMP\ncb-setup.exe"
+curl.exe -L -o "$env:TEMP\ncb-setup.exe" https://api.nextcoreops.com/downloads/nextcore-browser/moi-nhat/windows; & "$env:TEMP\ncb-setup.exe"
 ```
 
 **Cài đặt trong ba bước, khoảng hai phút:**
 
 1. **Tải bộ cài** từ bảng trên.
 2. **Cài đặt.** Tải bằng trình duyệt thì Windows có thể hiện màn xanh «Windows bảo vệ máy tính của bạn»: bấm *Thông tin bổ sung*, rồi *Chạy dù thế nào đi nữa*.
-3. **Đăng nhập NextCore.** App hiện mã 8 ký tự, bấm *Cho phép* trên [homestaynextcore.org](https://homestaynextcore.org). Trong giai đoạn beta không giới hạn số máy.
+3. **Đăng nhập NextCore.** App hiện mã 8 ký tự, bấm *Cho phép* trên [nextcoreops.com](https://nextcoreops.com). Trong giai đoạn beta không giới hạn số máy.
 
 | Yêu cầu | |
 |---|---|
@@ -359,7 +359,7 @@ Profile, cookie và khoá 2FA nằm trên máy bạn. Trạm nhiều máy chỉ 
 <details>
 <summary><b>Mất mạng thì sao?</b></summary>
 
-Quyết định của Kernel chạy tiếp bằng bản lưu trên máy tối đa 24 giờ. Quá hạn thì NextCore Command và NextCore E2E báo không khả dụng cho tới khi có mạng lại. App cần kết nối tới `homestaynextcore.org` ít nhất 3 ngày một lần để giữ phiên đăng nhập.
+Quyết định của Kernel chạy tiếp bằng bản lưu trên máy tối đa 24 giờ. Quá hạn thì NextCore Command và NextCore E2E báo không khả dụng cho tới khi có mạng lại. App cần kết nối tới `nextcoreops.com` ít nhất 3 ngày một lần để giữ phiên đăng nhập.
 </details>
 
 <details>
@@ -395,12 +395,12 @@ Bạn được dùng NextCore Command và NextCore E2E cho công việc của m�
 <details>
 <summary><b>Giá và gói dịch vụ?</b></summary>
 
-Có dùng thử miễn phí trước khi chọn gói; giai đoạn beta không giới hạn số máy. Chi tiết gói xem ở [homestaynextcore.org](https://homestaynextcore.org/nextcore-browser).
+Có dùng thử miễn phí trước khi chọn gói; giai đoạn beta không giới hạn số máy. Chi tiết gói xem ở [nextcoreops.com](https://nextcoreops.com/vi/nextcore-browser/).
 </details>
 
 ## Lộ trình
 
-**Đang có (24 mô-đun, bản 0.3.192)**
+**Đang có (24 mô-đun, bản 0.3.210)**
 Trình duyệt: Profile và proxy, Vân tay trình duyệt, Thao tác hàng loạt, Xếp cửa sổ, KHO PROXY, Mã 2FA, Sao lưu, KHO VPN · Dữ liệu và khách: GROUPCRAWL, CUSTOMERPOST, CRM · Tự động hoá: AUTOMATIONS, AGENT, MEDIA, NCB COMMAND · Cho developer: Local API + CDP, MCP, NEXTCORE TERMINAL, NCB_E2E, NEXTCORE DESIGN · Thêm trong app: EXTENSIONS, TOOLS, GROUPINVEST.
 
 **Sắp tới**
@@ -419,20 +419,20 @@ Trình duyệt: Profile và proxy, Vân tay trình duyệt, Thao tác hàng lo�
 | [NEXTCORE DESIGN](docs/design.md) | Vẽ trước, viết mã sau |
 | [Local API, CDP, MCP](docs/developer.md) | Điều khiển bằng script và AI agent |
 | [NCB Mobile](docs/mobile.md) | App iPhone và Android (đang phát triển) |
-| [Hướng dẫn đầy đủ](https://docs.homestaynextcore.org/nextcore-browser/) | Từng mô-đun, khắc phục lỗi |
+| [Hướng dẫn đầy đủ](https://docs.nextcoreops.com/nextcore-browser/) | Từng mô-đun, khắc phục lỗi |
 
 ## Hỗ trợ
 
 - **Lỗi và góp ý về app:** [mở issue](https://github.com/kennetvn/nextcore-browser-releases/issues/new/choose) kèm phiên bản app và hệ điều hành. Đừng dán mật khẩu, token hay khoá 2FA.
-- **Hỗ trợ tài khoản và gói dịch vụ:** liên hệ qua [homestaynextcore.org](https://homestaynextcore.org).
+- **Hỗ trợ tài khoản và gói dịch vụ:** liên hệ qua [nextcoreops.com](https://nextcoreops.com).
 - **Lỗ hổng bảo mật:** xem [SECURITY.md](SECURITY.md), không đăng công khai.
 
 ## Giấy phép
 
-NextCore Browser là phần mềm thương mại, **mã nguồn đóng**. Bản cài trong repo này chỉ được dùng theo [Điều khoản sử dụng](https://homestaynextcore.org/terms) của NextCore. Không dịch ngược, không bóc tách, không dùng kết quả của app để dựng sản phẩm cạnh tranh. Chi tiết ở [LICENSE.md](LICENSE.md).
+NextCore Browser là phần mềm thương mại, **mã nguồn đóng**. Bản cài trong repo này chỉ được dùng theo [Điều khoản sử dụng](https://nextcoreops.com/vi/terms/) của NextCore. Không dịch ngược, không bóc tách, không dùng kết quả của app để dựng sản phẩm cạnh tranh. Chi tiết ở [LICENSE.md](LICENSE.md).
 
 ---
 
 <div align="center">
-<sub>© 2026 NextCore · <a href="https://homestaynextcore.org/nextcore-browser">homestaynextcore.org/nextcore-browser</a></sub>
+<sub>© 2026 NextCore · <a href="https://nextcoreops.com/vi/nextcore-browser/">nextcoreops.com/vi/nextcore-browser</a></sub>
 </div>

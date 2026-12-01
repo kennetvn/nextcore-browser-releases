@@ -28,7 +28,7 @@ sha512sum -c SHA512SUMS --ignore-missing
 (Get-FileHash .\NextCoreBrowser-Setup-0.3.191.exe -Algorithm SHA512).Hash.ToLower()
 ```
 
-So kết quả với dòng tương ứng trong `SHA512SUMS`. Khác một ký tự thì đừng chạy tệp, tải lại từ [homestaynextcore.org](https://homestaynextcore.org/nextcore-browser).
+So kết quả với dòng tương ứng trong `SHA512SUMS`. Khác một ký tự thì đừng chạy tệp, tải lại từ [nextcoreops.com](https://nextcoreops.com/vi/nextcore-browser/).
 
 ## Phạm vi
 

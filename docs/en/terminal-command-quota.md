@@ -91,4 +91,4 @@ Machines on the same NextCore account find each other automatically through the 
 
 ## Detailed documentation
 
-[NEXTCORE TERMINAL](https://docs.homestaynextcore.org/nextcore-browser/nextcore-terminal/) · [NextCore Command overview](https://docs.homestaynextcore.org/nextcore-browser/tong-quan/) · [Workstations and multiple machines](https://docs.homestaynextcore.org/nextcore-browser/tram-nhieu-may/)
+[NEXTCORE TERMINAL](https://docs.nextcoreops.com/nextcore-browser/nextcore-terminal/) · [NextCore Command overview](https://docs.nextcoreops.com/nextcore-browser/tong-quan/) · [Workstations and multiple machines](https://docs.nextcoreops.com/nextcore-browser/tram-nhieu-may/)

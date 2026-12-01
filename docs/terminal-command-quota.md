@@ -91,4 +91,4 @@ Các máy cùng tài khoản NextCore tự thấy nhau qua **trạm** trong mạ
 
 ## Tài liệu chi tiết
 
-[NEXTCORE TERMINAL](https://docs.homestaynextcore.org/nextcore-browser/nextcore-terminal/) · [Tổng quan NextCore Command](https://docs.homestaynextcore.org/nextcore-browser/tong-quan/) · [Máy trạm và nhiều máy](https://docs.homestaynextcore.org/nextcore-browser/tram-nhieu-may/)
+[NEXTCORE TERMINAL](https://docs.nextcoreops.com/nextcore-browser/nextcore-terminal/) · [Tổng quan NextCore Command](https://docs.nextcoreops.com/nextcore-browser/tong-quan/) · [Máy trạm và nhiều máy](https://docs.nextcoreops.com/nextcore-browser/tram-nhieu-may/)

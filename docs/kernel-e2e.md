@@ -40,7 +40,7 @@ Quyền riêng tư của phần này: **chỉ gửi mã, nhóm hành động và
 
 ## Quyền sử dụng
 
-Bạn được dùng NextCore Command và NextCore E2E cho công việc của mình. NextCore Kernel chỉ được **áp dụng (Apply)**, không được **bóc tách (Extraction)** hay **chưng cất (Distillation)**: bạn và AI agent của bạn gọi phần mềm để nhận kết quả, không đọc, chép hay suy ngược ra quy tắc, lời nhắc, cách chấm điểm từ nhiều lần áp dụng. Chi tiết ở [LICENSE.md](../LICENSE.md) và [Điều khoản sử dụng, mục 7](https://homestaynextcore.org/terms).
+Bạn được dùng NextCore Command và NextCore E2E cho công việc của mình. NextCore Kernel chỉ được **áp dụng (Apply)**, không được **bóc tách (Extraction)** hay **chưng cất (Distillation)**: bạn và AI agent của bạn gọi phần mềm để nhận kết quả, không đọc, chép hay suy ngược ra quy tắc, lời nhắc, cách chấm điểm từ nhiều lần áp dụng. Chi tiết ở [LICENSE.md](../LICENSE.md) và [Điều khoản sử dụng, mục 7](https://nextcoreops.com/vi/terms/).
 
 ## NextCore E2E: đo trang trên profile thật
 
@@ -72,4 +72,4 @@ Agent hay báo «xong» và «xanh» quá sớm. Kernel và E2E đặt hai chố
 
 ## Tài liệu chi tiết
 
-[Về NextCore Kernel](https://docs.homestaynextcore.org/nextcore-browser/tong-quan/#ve-nextcore-kernel) · [NextCore E2E trong MCP](https://docs.homestaynextcore.org/developer/mcp/)
+[Về NextCore Kernel](https://docs.nextcoreops.com/nextcore-browser/tong-quan/#ve-nextcore-kernel) · [NextCore E2E trong MCP](https://docs.nextcoreops.com/developer/mcp/)

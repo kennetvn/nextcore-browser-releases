@@ -68,4 +68,4 @@ The full set has nearly 190 tools, which is heavy for assistants that limit the 
 
 ## Detailed documentation
 
-[Local API](https://docs.homestaynextcore.org/developer/local-api/) · [MCP for AI agents](https://docs.homestaynextcore.org/developer/mcp/) · [NextCore E2E](kernel-e2e.md) · [NEXTCORE DESIGN](design.md)
+[Local API](https://docs.nextcoreops.com/developer/local-api/) · [MCP for AI agents](https://docs.nextcoreops.com/developer/mcp/) · [NextCore E2E](kernel-e2e.md) · [NEXTCORE DESIGN](design.md)

@@ -12,13 +12,13 @@
 ![Modules](https://img.shields.io/badge/modules-24-16181D?style=flat-square)
 ![License](https://img.shields.io/badge/license-commercial%20%C2%B7%20closed%20source-16181D?style=flat-square)
 
-[**Download**](#download) · [Six pillars](#six-pillars) · [Architecture](#architecture) · [NCB Mobile](#ncb-mobile-in-development) · [Real-world use](#real-world-use) · [Comparison](#comparison) · [FAQ](#faq) · [Docs](https://docs.homestaynextcore.org/nextcore-browser/) · [Tiếng Việt](README.md)
+[**Download**](#download) · [Six pillars](#six-pillars) · [Architecture](#architecture) · [NCB Mobile](#ncb-mobile-in-development) · [Real-world use](#real-world-use) · [Comparison](#comparison) · [FAQ](#faq) · [Docs](https://docs.nextcoreops.com/nextcore-browser/) · [Tiếng Việt](README.md)
 
 </div>
 
 ---
 
-> **This repo only contains installers, release notes and introductory docs.** NextCore Browser is commercial, closed-source software. The installers here are byte-for-byte identical to the ones on [homestaynextcore.org](https://homestaynextcore.org/nextcore-browser); verify them with the `SHA512SUMS` file attached to each release.
+> **This repo only contains installers, release notes and introductory docs.** NextCore Browser is commercial, closed-source software. The installers here are byte-for-byte identical to the ones on [nextcoreops.com](https://nextcoreops.com/vi/nextcore-browser/); verify them with the `SHA512SUMS` file attached to each release.
 
 ## What NextCore Browser is
 
@@ -304,13 +304,13 @@ Built with Capacitor 8 and React, following NEXTCORE DESIGN drawings. Details: [
 - **Credential masking:** an agent reads a single cell verbatim only through a dedicated command, one cell at a time, and every call is logged. No tool returns a proxy password.
 - **The Anthropic API key never goes into commands, files or logs;** it goes only into that tab's environment variables. An agent over MCP cannot turn on the API-key mode.
 - **The installer carries no Kernel rules;** when a machine is revoked, its key is deleted.
-- The app must connect to `homestaynextcore.org` at least once every 3 days to keep the sign-in session.
+- The app must connect to `nextcoreops.com` at least once every 3 days to keep the sign-in session.
 - The update lists (`latest*.yml`) carry an ed25519 digital signature. Verify downloads with `SHA512SUMS`.
 - Report security vulnerabilities as described in [SECURITY.md](SECURITY.md).
 
 ## Download
 
-**Latest release: 0.3.192** (14/11/2026). Get the installers and the `SHA512SUMS` file from the [Releases page](https://github.com/kennetvn/nextcore-browser-releases/releases/latest).
+**Latest release: 0.3.210** (29/11/2026). Download the installers from [nextcoreops.com](https://nextcoreops.com/vi/nextcore-browser/); the [Releases page](https://github.com/kennetvn/nextcore-browser-releases/releases/latest) may lag behind this channel.
 
 | Platform | File | Size |
 |---|---|---|
@@ -323,14 +323,14 @@ Built with Capacitor 8 and React, following NEXTCORE DESIGN drawings. Details: [
 Windows farm machines can download and install with one PowerShell line, with no warning screen:
 
 ```powershell
-curl.exe -L -o "$env:TEMP\ncb-setup.exe" https://homestaynextcore.org/downloads/nextcore-browser/moi-nhat/windows; & "$env:TEMP\ncb-setup.exe"
+curl.exe -L -o "$env:TEMP\ncb-setup.exe" https://api.nextcoreops.com/downloads/nextcore-browser/moi-nhat/windows; & "$env:TEMP\ncb-setup.exe"
 ```
 
 **Install in three steps, about two minutes:**
 
 1. **Download the installer** from the table above.
 2. **Install.** If you downloaded it with a browser, Windows may show the blue «Windows protected your PC» screen: click *More info*, then *Run anyway*.
-3. **Sign in to NextCore.** The app shows an 8-character code; click *Allow* on [homestaynextcore.org](https://homestaynextcore.org). During the beta there is no limit on the number of machines.
+3. **Sign in to NextCore.** The app shows an 8-character code; click *Allow* on [nextcoreops.com](https://nextcoreops.com). During the beta there is no limit on the number of machines.
 
 | Requirement | |
 |---|---|
@@ -359,7 +359,7 @@ Profiles, cookies and 2FA keys live on your machine. The multi-machine relay onl
 <details>
 <summary><b>What happens if I lose the network?</b></summary>
 
-Kernel decisions keep running from the copy saved on the machine for up to 24 hours. Past that, NextCore Command and NextCore E2E report unavailable until the network is back. The app must connect to `homestaynextcore.org` at least once every 3 days to keep the sign-in session.
+Kernel decisions keep running from the copy saved on the machine for up to 24 hours. Past that, NextCore Command and NextCore E2E report unavailable until the network is back. The app must connect to `nextcoreops.com` at least once every 3 days to keep the sign-in session.
 </details>
 
 <details>
@@ -395,12 +395,12 @@ You may use NextCore Command and NextCore E2E for your own work, on your own rep
 <details>
 <summary><b>Pricing and plans?</b></summary>
 
-There is a free trial before choosing a plan; during the beta there is no limit on the number of machines. For plan details see [homestaynextcore.org](https://homestaynextcore.org/nextcore-browser).
+There is a free trial before choosing a plan; during the beta there is no limit on the number of machines. For plan details see [nextcoreops.com](https://nextcoreops.com/vi/nextcore-browser/).
 </details>
 
 ## Roadmap
 
-**Available now (24 modules, version 0.3.192)**
+**Available now (24 modules, version 0.3.210)**
 Browser: Profiles and proxy, Browser fingerprint, Bulk operations, Window arrangement, PROXY STORE, 2FA codes, Backup, VPN STORE · Data and customers: GROUPCRAWL, CUSTOMERPOST, CRM · Automation: AUTOMATIONS, AGENT, MEDIA, NCB COMMAND · For developers: Local API + CDP, MCP, NEXTCORE TERMINAL, NCB_E2E, NEXTCORE DESIGN · Also in the app: EXTENSIONS, TOOLS, GROUPINVEST.
 
 **Coming next**
@@ -419,20 +419,20 @@ Browser: Profiles and proxy, Browser fingerprint, Bulk operations, Window arrang
 | [NEXTCORE DESIGN](docs/en/design.md) | Draw first, code later |
 | [Local API, CDP, MCP](docs/en/developer.md) | Control by script and AI agent |
 | [NCB Mobile](docs/en/mobile.md) | iPhone and Android app (in development) |
-| [Full guide](https://docs.homestaynextcore.org/nextcore-browser/) | Each module, troubleshooting |
+| [Full guide](https://docs.nextcoreops.com/nextcore-browser/) | Each module, troubleshooting |
 
 ## Support
 
 - **App bugs and feedback:** [open an issue](https://github.com/kennetvn/nextcore-browser-releases/issues/new/choose) with the app version and operating system. Do not paste passwords, tokens or 2FA keys.
-- **Account and plan support:** contact us via [homestaynextcore.org](https://homestaynextcore.org).
+- **Account and plan support:** contact us via [nextcoreops.com](https://nextcoreops.com).
 - **Security vulnerabilities:** see [SECURITY.md](SECURITY.md), do not post them publicly.
 
 ## License
 
-NextCore Browser is commercial software, **closed source**. The installers in this repo may only be used under NextCore's [Terms of Use](https://homestaynextcore.org/terms). No reverse engineering, no extraction, no using the app's output to build competing products. Details in [LICENSE.md](LICENSE.md).
+NextCore Browser is commercial software, **closed source**. The installers in this repo may only be used under NextCore's [Terms of Use](https://nextcoreops.com/vi/terms/). No reverse engineering, no extraction, no using the app's output to build competing products. Details in [LICENSE.md](LICENSE.md).
 
 ---
 
 <div align="center">
-<sub>© 2026 NextCore · <a href="https://homestaynextcore.org/nextcore-browser">homestaynextcore.org/nextcore-browser</a></sub>
+<sub>© 2026 NextCore · <a href="https://nextcoreops.com/vi/nextcore-browser/">nextcoreops.com/vi/nextcore-browser</a></sub>
 </div>

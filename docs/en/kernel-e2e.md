@@ -40,7 +40,7 @@ Privacy of this part: **only codes, action groups and measurements are sent**, n
 
 ## Right of use
 
-You may use NextCore Command and NextCore E2E for your own work. NextCore Kernel may only be **applied (Apply)**, not **extracted (Extraction)** or **distilled (Distillation)**: you and your AI agents call the software to receive results, and do not read, copy or reverse-engineer the rules, prompts or scoring methods from many applications. Details in [LICENSE.md](../../LICENSE.md) and [Terms of Use, section 7](https://homestaynextcore.org/terms).
+You may use NextCore Command and NextCore E2E for your own work. NextCore Kernel may only be **applied (Apply)**, not **extracted (Extraction)** or **distilled (Distillation)**: you and your AI agents call the software to receive results, and do not read, copy or reverse-engineer the rules, prompts or scoring methods from many applications. Details in [LICENSE.md](../../LICENSE.md) and [Terms of Use, section 7](https://nextcoreops.com/vi/terms/).
 
 ## NextCore E2E: measure pages on real profiles
 
@@ -72,4 +72,4 @@ Agents often report «done» and «green» too early. Kernel and E2E put two che
 
 ## Detailed documentation
 
-[About NextCore Kernel](https://docs.homestaynextcore.org/nextcore-browser/tong-quan/#ve-nextcore-kernel) · [NextCore E2E in MCP](https://docs.homestaynextcore.org/developer/mcp/)
+[About NextCore Kernel](https://docs.nextcoreops.com/nextcore-browser/tong-quan/#ve-nextcore-kernel) · [NextCore E2E in MCP](https://docs.nextcoreops.com/developer/mcp/)

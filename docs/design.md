@@ -69,4 +69,4 @@ Kho NEXTCORE DESIGN của đội NextCore (03/11/2026): **297 bản vẽ, 3.231 
 
 ## Tài liệu chi tiết
 
-[NEXTCORE DESIGN](https://docs.homestaynextcore.org/nextcore-browser/nextcore-design/) · [Chuyển bản vẽ về NEXTCORE DESIGN](https://docs.homestaynextcore.org/nextcore-browser/chuyen-ban-ve-ve-ncd/)
+[NEXTCORE DESIGN](https://docs.nextcoreops.com/nextcore-browser/nextcore-design/) · [Chuyển bản vẽ về NEXTCORE DESIGN](https://docs.nextcoreops.com/nextcore-browser/chuyen-ban-ve-ve-ncd/)

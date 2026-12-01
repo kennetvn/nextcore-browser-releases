@@ -70,4 +70,4 @@ NextCore Browser là công cụ quản lý nhiều tài khoản và tự động
 
 ## Tài liệu chi tiết
 
-[Profile và proxy](https://docs.homestaynextcore.org/nextcore-browser/profile/) · [Trình duyệt và phiên bản](https://docs.homestaynextcore.org/nextcore-browser/trinh-duyet-phien-ban/) · [Kho proxy](https://docs.homestaynextcore.org/nextcore-browser/proxy/) · [Mã 2FA](https://docs.homestaynextcore.org/nextcore-browser/ma-2fa/) · [Sao lưu và khôi phục](https://docs.homestaynextcore.org/nextcore-browser/sao-luu-khoi-phuc/)
+[Profile và proxy](https://docs.nextcoreops.com/nextcore-browser/profile/) · [Trình duyệt và phiên bản](https://docs.nextcoreops.com/nextcore-browser/trinh-duyet-phien-ban/) · [Kho proxy](https://docs.nextcoreops.com/nextcore-browser/proxy/) · [Mã 2FA](https://docs.nextcoreops.com/nextcore-browser/ma-2fa/) · [Sao lưu và khôi phục](https://docs.nextcoreops.com/nextcore-browser/sao-luu-khoi-phuc/)

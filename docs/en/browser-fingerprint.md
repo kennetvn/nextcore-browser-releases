@@ -70,4 +70,4 @@ NextCore Browser is a tool for managing many accounts and for automation. Automa
 
 ## Detailed documentation
 
-[Profiles and proxy](https://docs.homestaynextcore.org/nextcore-browser/profile/) · [Browser and versions](https://docs.homestaynextcore.org/nextcore-browser/trinh-duyet-phien-ban/) · [Proxy store](https://docs.homestaynextcore.org/nextcore-browser/proxy/) · [2FA codes](https://docs.homestaynextcore.org/nextcore-browser/ma-2fa/) · [Backup and restore](https://docs.homestaynextcore.org/nextcore-browser/sao-luu-khoi-phuc/)
+[Profiles and proxy](https://docs.nextcoreops.com/nextcore-browser/profile/) · [Browser and versions](https://docs.nextcoreops.com/nextcore-browser/trinh-duyet-phien-ban/) · [Proxy store](https://docs.nextcoreops.com/nextcore-browser/proxy/) · [2FA codes](https://docs.nextcoreops.com/nextcore-browser/ma-2fa/) · [Backup and restore](https://docs.nextcoreops.com/nextcore-browser/sao-luu-khoi-phuc/)
