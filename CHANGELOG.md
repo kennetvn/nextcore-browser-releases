@@ -2,6 +2,51 @@
 
 Chỉ ghi những thay đổi người dùng nhìn thấy. Danh sách đầy đủ theo từng bản: [Releases](https://github.com/kennetvn/nextcore-browser-releases/releases).
 
+## 0.3.213 · 08/12/2026
+
+Gộp 0.3.211, 0.3.212 và 0.3.213.
+
+
+#### Cập nhật và thiết bị
+- Tự tải bản mới ở nền, chỉ tải phần khác biệt (đo thật khoảng 13 MB thay vì 155 MB), cài im lặng khi bạn thoát app; tab terminal đang chạy không bị ngắt.
+- Cài đặt › Thiết bị: ghép máy mới bằng mã QR hoặc link một lần, duyệt bằng mã 6 số, xem danh sách máy và thu hồi máy không dùng nữa.
+- Hộp thư ở thanh bên: đọc và trả lời câu hỏi của agent ngay trong app.
+
+#### NEXTCORE TERMINAL chế độ IDE
+- Bấm Chat là vào IDE 3 cột: cây Máy gộp phiên và việc; Chat chạy trên chính phiên CLI của tab (gõ ở Chat hay Terminal đều cùng một phiên); thẻ «Hướng làm», nút Dừng, chip ngữ cảnh, repo và nhánh.
+- Gõ lệnh như CLI: bảng «/» liệt kê lệnh thật của engine và skill của dự án, bảng «@» gợi ý tệp, màn «/model» chọn model và mức suy luận, «/mcp» bật tắt máy chủ MCP của phiên.
+- Tab «Thay đổi của phiên»: xem mọi tệp agent đã sửa, diff gộp, nhận xét từng dòng rồi gửi một tin.
+- Trả lời thẻ câu hỏi của Claude ngay trong khung chat, kể cả tab ở máy khác.
+- Hộp «Cần người» gom mọi tab đang chờ bạn trên mọi máy, Ctrl+Alt+J nhảy tới; «Chuyển việc» mang theo tóm tắt phiên.
+- App gần như không tốn CPU khi cửa sổ thu nhỏ; gõ chữ và nhận stream mượt hơn.
+
+#### Tài khoản agent và quota
+- Hạn mức Claude 5 giờ / 7 ngày hiện ngay ở dòng máy; màn Giá trị và khung Command hiện việc đã xong và % hạn mức theo từng tài khoản.
+- Tài khoản thêm bằng `claude setup-token` dùng được ở mọi lối mở Claude, cả việc nền `claude -p` và khung chat extension Claude Code trong VS Code / Cursor.
+- Tự đổi tài khoản không đóng tab đang làm dở, mở lại đúng phiên cũ.
+- Nạp skill đội cho Antigravity, Gemini CLI, Codex và Cursor như Claude Code.
+
+#### Khác
+- NextCore Browser tập trung vào profile, agent, GROUPCRAWL, CUSTOMERPOST, Automations và NEXTCORE DESIGN; CRM, PMS và SHEET đã gỡ khỏi app.
+- Thư viện MCP cài được máy chủ MCP chạy bằng Node trên máy chưa cài Node; gợi ý bộ MCP theo vai.
+- Lần đầu mở app khi máy chưa dùng AI: một chạm cài Claude Code CLI, đăng nhập và kiểm MCP.
+- Automations › Khám phá: bấm một mẫu để chạy thử một lượt, «Cấu hình ngay» mở thẳng trình tạo.
+- Tiện ích đã gán tự xin token thiết bị qua Local API, hết bước nhập mã ghép nối.
+- Sửa: app không còn khựng khi đồng bộ profile nhiều tiện ích; không chết lúc khởi động khi Windows không trả được thư mục Documents; macOS báo đúng khi hệ điều hành chặn quyền mạng LAN.
+
+## 0.3.210 · 29/11/2026
+
+Gộp 0.3.193 đến 0.3.210.
+
+- **Token Claude dài hạn:** đăng nhập agent bằng token `claude setup-token`, tạo một lần ở máy chính rồi đẩy xuống máy trạm; tab Claude mới tự chọn tài khoản còn nhiều hạn mức nhất.
+- **Thiết lập lần đầu:** hướng dẫn từng bước (đăng nhập, vai máy, kiểm môi trường, đăng nhập AI, chọn gói), tự cài Claude Code nếu máy chưa có. Đăng nhập qua auth.nextcoreops.com.
+- **NEXTCORE TERMINAL:** cây Máy › Repo › Worktree, bảng lệnh Ctrl+K (⌘K), phím tắt tuỳ chỉnh, tab NEXTCORE Assistant riêng, cập nhật xếp hàng và tự cài khi máy rảnh.
+- **NEXTCORE SSH:** SSH nhiều phiên, SFTP, đường hầm cổng; chân app hiện job CI đang chạy.
+- **Chat với agent:** đính kèm tệp, dán ảnh, Markdown; **Kịch bản** có trình tạo 6 bước; **Nuôi Browser** làm ấm profile mới.
+- **Bot:** Discord và Telegram nhận tin hai chiều, không mất tin khi NCB tắt.
+- **Chống bị nhận diện là máy tự động:** vân tay profile giữ đúng số nhân, RAM, màn hình thật.
+- Sửa lỗi cửa sổ đen trên một số máy Windows, cập nhật không còn đứng im, nhiều lỗi Terminal.
+
 ## 0.3.192 · 14/11/2026
 
 - **NCB không còn cần Orca:** mọi tab agent mở thẳng trong NEXTCORE TERMINAL. Nâng cấp từ 0.3.191, app tự chuyển tài khoản Claude từ Orca sang NCB một lần (sao lưu trước, tài khoản đã có thì không nhập trùng). Profile, tài khoản và trạng thái đăng nhập giữ nguyên.
