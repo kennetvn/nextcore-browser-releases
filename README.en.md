@@ -103,18 +103,16 @@ NCB **installs no agent**: it uses the Claude Code, Codex, Gemini CLI and Antigr
 Each NextCore account has **one** NextCore Command, on the main machine. Every tick it reads the whole picture: the task book, every tab on every machine, quota per account, file locks; then it assigns, tracks and accepts work by itself.
 
 ```mermaid
-flowchart LR
-  SRC["GitHub issues · Task book<br/>Work discovery · Live Chat"] --> CMD
-  subgraph MAIN["Main machine"]
-    CMD["NextCore Command<br/>score · pick model<br/>pick machine, tab, account · file locks"]
-  end
-  CMD <-->|relay, no open ports| WA["Windows workstation<br/>Claude · Codex · AGY"]
-  CMD <-->|relay, no open ports| WB["macOS workstation<br/>Claude · AGY"]
-  CMD <--> API["API key<br/>Agent SDK · Batch"]
-  WA & WB & API --> DONE["Reported → Verified → Accepted<br/>→ Awaiting release → Delivered"]
-  DONE -. "outcome at 24 h and 7 days" .-> CMD
-  CMD -. "situation" .-> K["NextCore Kernel"]
-  K -. "decision + reason code" .-> CMD
+flowchart TB
+  SRC["Work sources: issues, task book, discovery"] --> CMD
+  CMD["NextCore Command (main machine)"] <-->|via relay| WA["Windows workstation"]
+  CMD <-->|via relay| WB["macOS workstation"]
+  CMD <--> API["API key tab"]
+  CMD <-->|situation / decision| K["NextCore Kernel"]
+  WA --> DONE["Reported → Verified → Accepted → Delivered"]
+  WB --> DONE
+  API --> DONE
+  DONE -.->|outcome at 24 h, 7 days| K
 ```
 
 | Mechanism | Specifically |

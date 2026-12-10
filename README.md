@@ -105,18 +105,16 @@ Chi tiết: [NEXTCORE TERMINAL, NextCore Command và cân bằng quota](docs/ter
 Mỗi tài khoản NextCore có **một** NextCore Command, đặt ở máy chính. Mỗi nhịp nó đọc toàn cảnh: sổ việc, mọi tab trên mọi máy, quota từng tài khoản, khoá tệp; rồi tự giao, theo dõi và nghiệm thu.
 
 ```mermaid
-flowchart LR
-  SRC["Issue GitHub · Sổ việc<br/>Quét tìm việc · Live Chat"] --> CMD
-  subgraph MAIN["Máy chính"]
-    CMD["NextCore Command<br/>chấm điểm · chọn model<br/>chọn máy, tab, tài khoản · khoá tệp"]
-  end
-  CMD <-->|trạm, không mở cổng| WA["Máy trạm Windows<br/>Claude · Codex · AGY"]
-  CMD <-->|trạm, không mở cổng| WB["Máy trạm macOS<br/>Claude · AGY"]
-  CMD <--> API["Khoá API<br/>Agent SDK · Batch"]
-  WA & WB & API --> DONE["Báo xong → Đã kiểm → Nghiệm thu<br/>→ Chờ phát hành → Tới tay"]
-  DONE -. "kết quả 24 giờ và 7 ngày" .-> CMD
-  CMD -. "tình huống" .-> K["NextCore Kernel"]
-  K -. "quyết định + mã lý do" .-> CMD
+flowchart TB
+  SRC["Nguồn việc: issue, sổ việc, tự tìm"] --> CMD
+  CMD["NextCore Command (máy chính)"] <-->|qua trạm| WA["Máy trạm Windows"]
+  CMD <-->|qua trạm| WB["Máy trạm macOS"]
+  CMD <--> API["Tab khoá API"]
+  CMD <-->|tình huống / quyết định| K["NextCore Kernel"]
+  WA --> DONE["Báo xong → Đã kiểm → Nghiệm thu → Tới tay"]
+  WB --> DONE
+  API --> DONE
+  DONE -.->|kết quả 24 giờ, 7 ngày| K
 ```
 
 | Cơ chế | Cụ thể |
