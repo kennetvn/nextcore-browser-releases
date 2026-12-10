@@ -104,18 +104,9 @@ Chi tiết: [NEXTCORE TERMINAL, NextCore Command và cân bằng quota](docs/ter
 
 Mỗi tài khoản NextCore có **một** NextCore Command, đặt ở máy chính. Mỗi nhịp nó đọc toàn cảnh: sổ việc, mọi tab trên mọi máy, quota từng tài khoản, khoá tệp; rồi tự giao, theo dõi và nghiệm thu.
 
-```mermaid
-flowchart TB
-  SRC["Nguồn việc: issue, sổ việc, tự tìm"] --> CMD
-  CMD["NextCore Command (máy chính)"] <-->|qua trạm| WA["Máy trạm Windows"]
-  CMD <-->|qua trạm| WB["Máy trạm macOS"]
-  CMD <--> API["Tab khoá API"]
-  CMD <-->|tình huống / quyết định| K["NextCore Kernel"]
-  WA --> DONE["Báo xong → Đã kiểm → Nghiệm thu → Tới tay"]
-  WB --> DONE
-  API --> DONE
-  DONE -.->|kết quả 24 giờ, 7 ngày| K
-```
+<div align="center">
+<img src="assets/command-flow.svg" alt="Luồng NextCore Command: nguồn việc, Command, máy trạm, bàn giao, Kernel" width="860">
+</div>
 
 | Cơ chế | Cụ thể |
 |---|---|

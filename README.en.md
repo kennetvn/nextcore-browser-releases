@@ -102,18 +102,9 @@ NCB **installs no agent**: it uses the Claude Code, Codex, Gemini CLI and Antigr
 
 Each NextCore account has **one** NextCore Command, on the main machine. Every tick it reads the whole picture: the task book, every tab on every machine, quota per account, file locks; then it assigns, tracks and accepts work by itself.
 
-```mermaid
-flowchart TB
-  SRC["Work sources: issues, task book, discovery"] --> CMD
-  CMD["NextCore Command (main machine)"] <-->|via relay| WA["Windows workstation"]
-  CMD <-->|via relay| WB["macOS workstation"]
-  CMD <--> API["API key tab"]
-  CMD <-->|situation / decision| K["NextCore Kernel"]
-  WA --> DONE["Reported → Verified → Accepted → Delivered"]
-  WB --> DONE
-  API --> DONE
-  DONE -.->|outcome at 24 h, 7 days| K
-```
+<div align="center">
+<img src="assets/command-flow.en.svg" alt="NextCore Command flow: work sources, Command, workstations, handoff, Kernel" width="860">
+</div>
 
 | Mechanism | Specifically |
 |---|---|
