@@ -40,7 +40,7 @@ A desktop app for Windows, macOS and Linux, in three layers:
 - **IDE mode in NEXTCORE TERMINAL:** Chat runs on the tab's own CLI session, «/» and «@» pickers like the CLI, a «Session changes» tab with diffs and per-line comments, answer Claude's question cards right in the chat.
 - **Pair a machine with a QR code**, approve with a 6-digit code, revoke machines you no longer use. **Inbox** in the app to answer agents' questions.
 - **Claude 5-hour / 7-day limits** shown on each machine row; `claude setup-token` accounts work everywhere Claude is launched, including the Claude Code extension in VS Code / Cursor.
-- NCB now focuses on profiles, agents, GROUPCRAWL, CUSTOMERPOST, Automations and NEXTCORE DESIGN; **CRM, PMS and SHEET were removed from the app**.
+- NCB now focuses on profiles, agents, GROUPCRAWL, CUSTOMERPOST, Automations and NEXTCORE DESIGN.
 
 Full list: [CHANGELOG.md](CHANGELOG.md) (Vietnamese) · [Releases](https://github.com/kennetvn/nextcore-browser-releases/releases).
 
@@ -92,10 +92,6 @@ NCB **installs no agent**: it uses the Claude Code, Codex, Gemini CLI and Antigr
 - **Quota is one pool.** Near a limit the tab switches account and Claude continues the same session, without closing work in progress; the whole fleet uses accounts that reset soonest first so no quota goes to waste.
 - **Voice input** runs entirely on the machine (whisper.cpp); no audio goes to the cloud.
 
-<div align="center">
-<img src="assets/screens/nb-terminal-tai-khoan.webp" alt="Accounts and quota: 5-hour and 7-day limits per Claude account, threshold forecast, auto-switch toggle" width="860">
-</div>
-
 > NCB only balances between **your own** accounts and plans: it adds no quota, uses no one else's account and changes no provider limit.
 
 ## 4. NextCore Command
@@ -146,10 +142,6 @@ The Kernel is the operating knowledge running inside NCB, the decision maker tha
 ## 7. NEXTCORE DESIGN
 
 A UI design library inside NCB. Many agents draw in parallel through the `ncd_*` MCP tools, you comment on the drawing, then code is written to match it. Every screen covers 5 states × 4 device sizes; import from Penpot, Figma, Sketch, PDF, HTML, SVG; end-to-end encrypted sync across machines; export PNG, SVG or a view link for people without the app.
-
-<div align="center">
-<img src="assets/screens/nb-ncd-nhap.webp" alt="NEXTCORE DESIGN: an imported page with 1440 and 390 boards" width="860">
-</div>
 
 ## For developers
 

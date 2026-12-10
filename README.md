@@ -40,7 +40,7 @@ Một ứng dụng cho Windows, macOS và Linux, gồm ba lớp:
 - **NEXTCORE TERMINAL chế độ IDE:** Chat chạy trên chính phiên CLI của tab, bảng «/» và «@» như CLI, tab «Thay đổi của phiên» xem diff và nhận xét từng dòng, trả lời thẻ câu hỏi của Claude ngay trong khung chat.
 - **Ghép máy bằng mã QR**, duyệt bằng mã 6 số, thu hồi máy không dùng nữa. **Hộp thư** trong app để trả lời câu hỏi của agent.
 - **Hạn mức Claude 5 giờ / 7 ngày** hiện ngay ở dòng máy; tài khoản `claude setup-token` dùng được ở mọi lối mở Claude, kể cả extension Claude Code trong VS Code / Cursor.
-- NCB tập trung vào profile, agent, GROUPCRAWL, CUSTOMERPOST, Automations và NEXTCORE DESIGN; **CRM, PMS và SHEET đã gỡ khỏi app**.
+- NCB tập trung vào profile, agent, GROUPCRAWL, CUSTOMERPOST, Automations và NEXTCORE DESIGN.
 
 Đầy đủ: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/kennetvn/nextcore-browser-releases/releases).
 
@@ -91,10 +91,6 @@ NCB **không cài agent nào**: nó dùng Claude Code, Codex, Gemini CLI, Antigr
 - **Giao issue GitHub bằng một phím** (`Alt+I`). Mỗi tab ghi rõ động cơ, model, tài khoản, hạn mức 5 giờ và 7 ngày còn lại.
 - **Quota là một bể chung.** Gần ngưỡng thì đổi tài khoản mà Claude tiếp tục đúng phiên cũ, không đóng tab đang làm dở; cả đội máy dùng trước tài khoản sắp làm mới để quota không bỏ phí.
 - **Nhập bằng giọng nói** chạy hoàn toàn trên máy (whisper.cpp), không gửi âm thanh lên đám mây.
-
-<div align="center">
-<img src="assets/screens/nb-terminal-tai-khoan.webp" alt="Tài khoản và quota: hạn mức 5 giờ và 7 ngày của từng tài khoản Claude, dự báo chạm ngưỡng, công tắc tự đổi" width="860">
-</div>
 
 > NCB chỉ cân bằng giữa các tài khoản và gói **của chính bạn**: không thêm quota, không dùng tài khoản người khác, không đổi giới hạn của nhà cung cấp.
 
@@ -148,10 +144,6 @@ Kernel là phần tri thức vận hành chạy bên trong NCB, bộ quyết đ�
 ## 7. NEXTCORE DESIGN
 
 Kho bản vẽ giao diện nằm ngay trong NCB. Nhiều agent vẽ song song qua MCP `ncd_*`, bạn góp ý trên bản vẽ, rồi mới viết mã bám đúng bản vẽ. Mỗi màn đủ 5 trạng thái × 4 khổ máy; nhập từ Penpot, Figma, Sketch, PDF, HTML, SVG; đồng bộ nhiều máy, mã hoá đầu cuối; xuất PNG, SVG, link xem cho người không cài app.
-
-<div align="center">
-<img src="assets/screens/nb-ncd-nhap.webp" alt="NEXTCORE DESIGN: trang vừa nhập, hai bảng khổ 1440 và 390" width="860">
-</div>
 
 Chi tiết: [NEXTCORE DESIGN](docs/design.md).
 
